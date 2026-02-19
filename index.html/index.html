@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>接客レポート</title>
+</head>
+<body>
+  <h1>接客レポート</h1>
+  <form>
+
+  <h2>日付</h2>
+    <p><input type="date"></p>
+    <br>
+    
+  <h2>担当内容</h2>
+    <p><input type="checkbox" name="job" value="1">キャッチ</p>
+    <p><input type="checkbox" name="job" value="2">クローズ</p>
+    <p><input type="checkbox" name="job" value="3">登録</p>
+    <br>
+
+  <h2>獲得キャリア</h2>
+    <p><input type="checkbox" name="carrier" value="1">獲得なし</p>
+       <input type="checkbox" name="carrier" value="2">docomo
+    <p><input type="checkbox" name="carrier" value="3">ahamo</p>
+       <input type="checkbox" name="carrier" value="4">au
+    <p><input type="checkbox" name="carrier" value="5">UQ</p>
+       <input type="checkbox" name="carrier" value="6">SB
+    <p><input type="checkbox" name="carrier" value="7">YM</p>
+       <input type="checkbox" name="carrier" value="8">楽天
+       <input type="checkbox" name="carrier" value="9">mineo
+       <input type="checkbox" name="carrier" value="10">jcomo mobile
+       <input type="checkbox" name="carrier" value="11">AEON mobile
+    <p><input type="checkbox" name="carrier" value="12">povo</p>
+       <input type="checkbox" name="carrier" value="13">その他
+    <br>
+
+  <h2>光獲得キャリア</h2>
+    <p><input type="checkbox" name="internet" value="1">獲得なし</p>
+       <input type="checkbox" name="internet" value="2">ドコモ光
+    <p><input type="checkbox" name="internet" value="3">Home5G</p>
+       <input type="checkbox" name="internet" value="4">auひかり
+       <input type="checkbox" name="internet" value="5">Biglobe
+    <p><input type="checkbox" name="internet" value="6">UQ WiMAX</p>
+       <input type="checkbox" name="internet" value="7">rakuten光
+    <p><input type="checkbox" name="internet" value="8">フレッツ光</p>
+       <input type="checkbox" name="internet" value="9">NURO光
+       <input type="checkbox" name="internet" value="10">jcom
+       <input type="checkbox" name="internet" value="11">ベイコム
+    <p><input type="checkbox" name="internet" value="12">eo光</p>
+       <input type="checkbox" name="internet" value="13">SB光1ギガ
+    <p><input type="checkbox" name="internet" value="14">SB Air</p>
+       <input type="checkbox" name="internet" value="15">その他
+    <br>
+    
+  <h2>獲得案件</h2>
+       <input type="checkbox" name="get" value="1">SB MNP SIM
+       <input type="checkbox" name="get" value="2">SB MNP POS
+       <input type="checkbox" name="get" value="3">SB 新規 SIM
+       <input type="checkbox" name="get" value="4">SB 新規 POS
+       <input type="checkbox" name="get" value="5">SB 機変
+    <p><input type="checkbox" name="get" value="6">SB 番号移行</p>
+       <input type="checkbox" name="get" value="7">YM MNP SIM
+       <input type="checkbox" name="get" value="8">YM MNP POS
+       <input type="checkbox" name="get" value="9">YM 新規 SIM
+       <input type="checkbox" name="get" value="10">YM 新規 POS
+       <input type="checkbox" name="get" value="11">YM 機変
+    <p><input type="checkbox" name="get" value="12">YM 番号移行</p>
+       <input type="checkbox" name="get" value="13">SB 端末単体
+    <p><input type="checkbox" name="get" value="14">YM 端末単体</p>
+       <input type="checkbox" name="get" value="15">SB光1ギガ
+       <input type="checkbox" name="get" value="16">SB光10ギガ
+       <input type="checkbox" name="get" value="17">SBAir 新規
+       <input type="checkbox" name="get" value="18">SBAir 機変
+    <br>
+
+  <h2>メモ</h2>
+    <textarea name="tbox2" rows="3" cols="50" wrap="hard">
+      案件内容についてのメモ
+    </textarea>
+
+    <button type="submit">送信する</button>
+
+  </form>
+  <script src="script.js"></script>
+</body>
+</html>
